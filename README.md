@@ -4,12 +4,12 @@
 
 ---
 
-![](https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/8689467/gatsby.gif)
+![](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHBrZzN2b2UzcDVlaGdneTAyeGFoY2d4OWZjbXZyb2hranF4cTZxNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ckr4W2ppxPBeIF8dx4/giphy.gif)
 
 ---
 
-- 🌍 Website [here](https://lyveratweaks.cc)
-- 📫 Contact: @ath7x
+- Portfolio [here](https://lyveratweaks.cc/athex)
+- Contact @ath7x
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/917920253902741546?showDisplayName=true&hideStatus=true&hideSpotify=true&hideActivity=true&theme=light)](https://discord.com/users/917920253902741546)
 
