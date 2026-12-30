@@ -1,15 +1,16 @@
-<h1 align="center"><b>Hi , Athex here </b>
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
+![](https://i.pinimg.com/1200x/c8/60/24/c8602423c802de3aa155651031f63c35.jpg)
 
----
+# Hi, I'm Athex👋
 
-![](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHBrZzN2b2UzcDVlaGdneTAyeGFoY2d4OWZjbXZyb2hranF4cTZxNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ckr4W2ppxPBeIF8dx4/giphy.gif)
+<!-- One line on what you do. -->
 
----
+## Recent Projects / Where I contributed
 
-- Portfolio [here](https://lyveratweaks.cc/athex)
-- Contact @ath7x
+- [Lyvera](https://lyveratweaks.cc):  Windows Tweaking Utility  written in C#
+- [Rallera](https://top.gg/rallera): 2021-2023, #6 Largest  Music Bot on https://top.gg with over 70k servers and over 1.6million total members at peak. Written in JS
+- [Napse.ac](https://napse.ac):  Detection Staff
+- [Analystic](https://analystic.de):  Team Management, Detection Staff
+- [OceanAC](anticheat.ac):  Staff and Head of Networking
+- [StormSS](https://stormss.cc):  Senior PC Checker
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/917920253902741546?showDisplayName=true&hideStatus=true&hideSpotify=true&hideActivity=true&theme=light)](https://discord.com/users/917920253902741546)
-
